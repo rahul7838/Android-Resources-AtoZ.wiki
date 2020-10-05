@@ -1,2 +1,3 @@
-* https://medium.com/@lukaszburcon/flow-and-livedata-in-mvvm-architecture-6f8879b96ce0
-* https://medium.com/androiddevelopers/lessons-learnt-using-coroutines-flow-4a6b285c0d06
+*[Lessons learnt using Coroutines Flow in the Android Dev Summit 2019 app](https://medium.com/@lukaszburcon/flow-and-livedata-in-mvvm-architecture-6f8879b96ce0)
+
+*[Room 🔗 Flow](https://medium.com/androiddevelopers/lessons-learnt-using-coroutines-flow-4a6b285c0d06)
