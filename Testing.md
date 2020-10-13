@@ -1,0 +1,1 @@
+* [Android Testing blue print](https://github.com/googlesamples/android-testing-templates/tree/master/AndroidTestingBlueprint)
