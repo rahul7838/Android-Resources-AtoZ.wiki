@@ -4,7 +4,7 @@ Prominent Android Framework
 * [Loitte animation](https://github.com/airbnb/lottie-android())
 * [ google /
 flexbox-layout](https://github.com/google/flexbox-layout)
-
+* [How to write recycler view adapter in different scenarios like multi select, action mode](https://github.com/davideas/FlexibleAdapter)
 
 
 Android App for reference 
