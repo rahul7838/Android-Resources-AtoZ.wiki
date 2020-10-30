@@ -5,6 +5,7 @@ Prominent Android Framework
 * [ google /
 flexbox-layout](https://github.com/google/flexbox-layout)
 * [How to write recycler view adapter in different scenarios like multi select, action mode](https://github.com/davideas/FlexibleAdapter)
+* [rootbeer](https://github.com/scottyab/rootbeer)
 
 
 Android App for reference 
