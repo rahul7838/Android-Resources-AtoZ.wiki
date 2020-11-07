@@ -1,3 +1,14 @@
 * https://github.com/MindorksOpenSource/android-interview-questions
 * https://github.com/derekargueta/Android-Interview-Questions
 * https://android.jlelse.eu/android-interview-questions-cheat-sheet-96ea01c88def
+
+
+* when activity onstart method is called
+* data class Employee(name: String, id: Int)
+
+u have function fun(employee: Employee, list: List<Employee>): Boolean {}
+ how this function will find the given employee is there in given list of employee
+
+* me 100 mb ki file thread se kyo download nai kar sakta
+ why i need long running component like service for that
+or any other component like work manager etc etc
