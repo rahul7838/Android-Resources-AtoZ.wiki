@@ -1,1 +1,1 @@
-* When ever we get data from server like list of employess. In which format did we get data (eg. stream of bytes, json )
+* When ever we get data from server like list of employess. In which format did we get data. 
