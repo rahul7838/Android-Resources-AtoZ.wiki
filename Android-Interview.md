@@ -7,8 +7,10 @@
 * data class Employee(name: String, id: Int)
 
 u have function fun(employee: Employee, list: List<Employee>): Boolean {}
- how this function will find the given employee is there in given list of employee
+ how this function will find the given employee is therein given list of employee
 
 * me 100 mb ki file thread se kyo download nai kar sakta
  why i need long running component like service for that
 or any other component like work manager etc etc
+
+* Service run on mainthread ...why can not we start context.StartAlertDialog on the main thread.
