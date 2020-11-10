@@ -1,0 +1,3 @@
+* [Java: When to Use (n >> 8) & 0xff and When to Use (byte)(n >>> 8)](https://android.jlelse.eu/java-when-to-use-n-8-0xff-and-when-to-use-byte-n-8-2efd82ae7dd7)
+* [What does value & 0xff do in Java?](https://stackoverflow.com/questions/11380062/what-does-value-0xff-do-in-java#:~:text=0xff%20is%20an%20int%20literal,the%20desired%20value%20for%20result%20.)*
+* [java static method, variable space allocation vs companion](https://www.linkedin.com/pulse/static-variables-methods-java-where-jvm-stores-them-kotlin-malisciuc/)
