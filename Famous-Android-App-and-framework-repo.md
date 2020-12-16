@@ -7,7 +7,7 @@ flexbox-layout](https://github.com/google/flexbox-layout)
 * [How to write recycler view adapter in different scenarios like multi select, action mode](https://github.com/davideas/FlexibleAdapter)
 * [rootbeer - A library to help find rooted devices](https://github.com/scottyab/rootbeer)
 * [Using SVG in android](https://github.com/BigBadaboom/androidsvg)
-* [Sqlcipher for Room database] (https://mvnrepository.com/artifact/net.zetetic/android-database-sqlcipher/4.4.2)
+* [Sqlcipher for Room database](https://mvnrepository.com/artifact/net.zetetic/android-database-sqlcipher/4.4.2)
 
 
 Android App for reference 
