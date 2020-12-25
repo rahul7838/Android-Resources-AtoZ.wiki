@@ -14,4 +14,5 @@ flexbox-layout](https://github.com/google/flexbox-layout)
 Android App for reference 
 * [An Android app which provides design news, inspiration & example of implementing material design](https://github.com/android/plaid/tree/master)
 * [QKSMS App](https://github.com/moezbhatti/qksms)
+
 *[Android app architecture sample MVVM](https://github.com/android/architecture-components-samples/tree/88747993139224a4bb6dbe985adf652d557de621/GithubBrowserSample)
