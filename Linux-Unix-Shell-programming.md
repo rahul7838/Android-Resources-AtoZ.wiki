@@ -1,1 +1,1 @@
-* [Basic command for shell programming](https://github.com/n8ebel/GitHubActionsAutomationSandbox)
+* [Basic command for shell programming](https://www.tutorialspoint.com/unix/shell_scripting.htm)
