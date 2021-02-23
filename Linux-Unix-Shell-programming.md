@@ -1,0 +1,1 @@
+* [Basic command for shell programming](https://github.com/n8ebel/GitHubActionsAutomationSandbox)
