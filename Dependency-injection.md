@@ -1,1 +1,1 @@
-* [Dynamic parameter injection](https://github.com/InsertKoinIO/koin/issues/59)
+* [Dynamic parameter injection koin](https://github.com/InsertKoinIO/koin/issues/59)
