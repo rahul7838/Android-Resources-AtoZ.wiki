@@ -14,3 +14,7 @@ u have function fun(employee: Employee, list: List<Employee>): Boolean {}
 or any other component like work manager etc etc
 
 * Service run on mainthread ...why can not we start context.StartAlertDialog on the main thread.
+
+### Scenarios
+
+* [How will you implement search](https://blog.mindorks.com/instant-search-using-kotlin-flow-operators)
