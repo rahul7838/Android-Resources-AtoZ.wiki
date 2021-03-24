@@ -22,3 +22,8 @@ or any other component like work manager etc etc
 * [If you have mutiple subscribeOn which one will take precedence](https://proandroiddev.com/understanding-rxjava-subscribeon-and-observeon-744b0c6a41ea)
 * [RxJava VS. Coroutines](https://medium.com/swlh/rxjava-vs-coroutines-in-two-use-cases-71925479cb85)
 * [How coroutine work internally...does it used java thread or anything else]
+* [Volley vs Retofit]
+* UI rendering performance check
+* Glide vs picasso. How Glide works internally
+* How recyclerview works internally
+* 
