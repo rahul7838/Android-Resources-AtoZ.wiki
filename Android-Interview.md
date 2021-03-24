@@ -19,3 +19,4 @@ or any other component like work manager etc etc
 
 * [How will you implement search fetching data from network](https://blog.mindorks.com/instant-search-using-kotlin-flow-operators)
 * [chaining api call. Api1->api2 -> api&api2](https://enginebai.com/2018/12/30/rxjava-api-zip/)
+* [If you have mutiple subscribeOn which one will take precedence](https://proandroiddev.com/understanding-rxjava-subscribeon-and-observeon-744b0c6a41ea)
