@@ -14,7 +14,8 @@ u have function fun(employee: Employee, list: List<Employee>): Boolean {}
 or any other component like work manager etc etc
 
 * Service run on mainthread ...why can not we start context.StartAlertDialog on the main thread.
-*[Android App Release Checklist For The Production Launch](https://medium.com/mindorks/android-app-release-checklist-for-the-production-launch-4095f46d04fa)
+
+* [Android App Release Checklist For The Production Launch](https://medium.com/mindorks/android-app-release-checklist-for-the-production-launch-4095f46d04fa)
 
 ### Scenarios
 
