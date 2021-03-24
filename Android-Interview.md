@@ -26,4 +26,4 @@ or any other component like work manager etc etc
 * UI rendering performance check
 * Glide vs picasso. How Glide works internally
 * How recyclerview works internally
-* 
+* How to reduce apk size
