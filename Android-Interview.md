@@ -29,3 +29,5 @@ or any other component like work manager etc etc
 * Glide vs picasso. How Glide works internally
 * How recyclerview works internally
 * How to reduce apk size
+* Are you aware of strict mode in debugging
+* [Things to check before releasing your code](https://medium.com/mindorks/android-app-release-checklist-for-the-production-launch-4095f46d04fa)
