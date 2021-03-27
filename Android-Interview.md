@@ -31,3 +31,32 @@ or any other component like work manager etc etc
 * How to reduce apk size
 * Are you aware of strict mode in debugging
 * [Things to check before releasing your code](https://medium.com/mindorks/android-app-release-checklist-for-the-production-launch-4095f46d04fa)
+
+### myBillbook
+
+* [Glide is used for image chaching ...how we can create our own caching system. FOr each url Glide make api call and cache it how we can do that]
+* [Debounce. Implementing search functionality]
+* [Why navigation component is used instead of traditional navigation]
+* [Sending some data back from fragment B to fragment A using navigation fragment]
+* [what is patch, get, put, post]
+* [Retrofit give 2 callback on api call success or failure how it decide]
+* [In which format you will upload the file? Due to internet switched of file upload is not completed how will will u resume from the same place.]
+* 400 series and 500 series error code
+* How will you make your app work offline
+
+### Gojek
+
+* UI rendering performance test
+* Memory and CPU profiling
+* what will check in your code before release
+* Chaining API call in rxjava and merge 1st response and 2nd response
+
+
+### Zee5
+
+* Stict mode
+* Noinline, crossinline, inline
+* How will you render very high-resolution image
+* what is CoroutineScope, write how will you emit and collect data using flow
+* You have list of songs select random songs from that without repeating, using single variable.
+* internal access specifier
