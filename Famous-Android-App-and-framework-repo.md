@@ -9,6 +9,7 @@ flexbox-layout](https://github.com/google/flexbox-layout)
 * [Using SVG in android](https://github.com/BigBadaboom/androidsvg)
 * [Sqlcipher for Room database](https://mvnrepository.com/artifact/net.zetetic/android-database-sqlcipher/4.4.2)
 * [Calling java from java script](https://github.com/cashapp/duktape-android)
+* [Image loading library coil](https://github.com/coil-kt/coil)
 
 
 Android App for reference 
