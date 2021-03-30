@@ -54,9 +54,17 @@ or any other component like work manager etc etc
 
 ### Zee5
 
-* Stict mode
+* Strict mode
 * Noinline, crossinline, inline
 * How will you render very high-resolution image
 * what is CoroutineScope, write how will you emit and collect data using flow
 * You have list of songs select random songs from that without repeating, using single variable.
 * internal access specifier
+
+### CondeNast
+project assignment - LatestNews- show list of news from newsapi.org
+* Service Locator vs Dependency injection
+* Koin VS Dagger 2
+* How flow can eliminate Custom class like SingleLiveEvent
+* what if we can use the same instance of okhttp with multiple retrofit instance
+* Is single of koin is implemented using Singleton pattern 
