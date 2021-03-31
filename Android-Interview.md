@@ -32,6 +32,7 @@ or any other component like work manager etc etc
 * Are you aware of strict mode in debugging
 * [Things to check before releasing your code](https://medium.com/mindorks/android-app-release-checklist-for-the-production-launch-4095f46d04fa)
 
+
 ### myBillbook
 
 * [Glide is used for image chaching ...how we can create our own caching system. FOr each url Glide make api call and cache it how we can do that]
@@ -69,3 +70,5 @@ project assignment - LatestNews- show list of news from newsapi.org
 * How flow can eliminate Custom class like SingleLiveEvent
 * what if we can use the same instance of okhttp with multiple retrofit instance
 * Is single of koin is implemented using Singleton pattern 
+
+### Notes feom the talk app debudding [https://www.youtube.com/watch?v=qXVxuLvzKek](https://www.youtube.com/watch?v=qXVxuLvzKek)
