@@ -71,4 +71,8 @@ project assignment - LatestNews- show list of news from newsapi.org
 * what if we can use the same instance of okhttp with multiple retrofit instance
 * Is single of koin is implemented using Singleton pattern 
 
-### Notes feom the talk app debudding [https://www.youtube.com/watch?v=qXVxuLvzKek](https://www.youtube.com/watch?v=qXVxuLvzKek)
+### Notes feom the talk app debudding 
+[https://www.youtube.com/watch?v=qXVxuLvzKek](https://www.youtube.com/watch?v=qXVxuLvzKek)
+* Cold app start in android application
+* Systrace
+* a/b testing
