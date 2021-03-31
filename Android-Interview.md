@@ -60,6 +60,7 @@ or any other component like work manager etc etc
 * what is CoroutineScope, write how will you emit and collect data using flow
 * You have list of songs select random songs from that without repeating, using single variable.
 * internal access specifier
+* what is Decor view
 
 ### CondeNast
 project assignment - LatestNews- show list of news from newsapi.org
