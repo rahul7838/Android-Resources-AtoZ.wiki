@@ -1,0 +1,2 @@
+* [Git Repo on github...can be used to understand command]()(https://github.com/git/git/blob/master/Documentation/giteveryday.txt)
+* [Git documentation](https://stackoverflow.com/questions/32085652/whats-the-meaning-of-in-git-command-synopsis)
