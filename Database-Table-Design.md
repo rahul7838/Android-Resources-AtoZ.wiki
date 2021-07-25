@@ -1,0 +1,1 @@
+*[Table design in database](https://dzone.com/articles/how-to-handle-a-many-to-many-relationship-in-datab)
