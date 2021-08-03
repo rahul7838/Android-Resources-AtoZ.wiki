@@ -1,1 +1,2 @@
 * [Advanced Android 04.1 Part A:Profile GPU Rendering tool](https://developer.android.com/codelabs/advanced-android-training-profile-gpu?index=..%2F..advanced-android-training#0)
+* [android/architecture-components-samples](https://github.com/android/architecture-components-samples/tree/main/NavigationAdvancedSample)
