@@ -4,3 +4,5 @@
 * [How to store the key in android](https://medium.com/@ericfu/securely-storing-secrets-in-an-android-application-501f030ae5a3)
 
 * [How and where to save private api keys](https://guides.codepath.com/android/Storing-Secret-Keys-in-Android)
+* [Migrating from LiveData to Kotlin’s Flow](https://medium.com/androiddevelopers/migrating-from-livedata-to-kotlins-flow-379292f419fb)
+* [The Android Lifecycle cheat sheet — part III : Fragments](https://medium.com/androiddevelopers/the-android-lifecycle-cheat-sheet-part-iii-fragments-afc87d4f37fd)
