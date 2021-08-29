@@ -6,6 +6,7 @@
 
 * [Testing asynchronous RxJava code using Mockito](https://medium.com/@fabioCollini/testing-asynchronous-rxjava-code-using-mockito-8ad831a16877)
 * [Testing static method call in java](https://www.javaindeed.com/3-best-practices-to-test-a-code-that-calls-static-methods/)
+* [Snap shot testing in Android](https://sergio-sastre.medium.com/an-introduction-to-snapshot-testing-on-android-in-2021-c9826e22deb1)
 
 ### BBD Testing with Espresso and Cucumber
 * [Android BDD with Cucumber and Espresso — the full guide](https://medium.com/gumtree-dev-team/android-bdd-with-cucumber-and-espresso-the-full-guide-9c20cfcb8535)
