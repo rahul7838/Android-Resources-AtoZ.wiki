@@ -1,2 +1,3 @@
 * [Data structure video courses github](https://github.com/Developer-Y/cs-video-courses)
 * [the-most-appropriate-way-to-implement-a-heap-is-with-an-array-rather-than-a-link](https://cs.stackexchange.com/questions/41719/the-most-appropriate-way-to-implement-a-heap-is-with-an-array-rather-than-a-link/75697)
+* [Heap vs Binary Tree](https://stackoverflow.com/questions/2027848/heaps-vs-binary-trees-how-to-implement)
