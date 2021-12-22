@@ -5,3 +5,5 @@
 [Database relation with Room](https://medium.com/androiddevelopers/database-relations-with-room-544ab95e4542)
 
 [7 Pro-tips for Room](https://medium.com/androiddevelopers/7-pro-tips-for-room-fbadea4bfbd1)
+
+[Sqlite Date & Time explanation](https://sqlite.org/lang_datefunc.html)
