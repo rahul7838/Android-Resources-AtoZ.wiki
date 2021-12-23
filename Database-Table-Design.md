@@ -7,3 +7,5 @@
 [7 Pro-tips for Room](https://medium.com/androiddevelopers/7-pro-tips-for-room-fbadea4bfbd1)
 
 [Sqlite Date & Time explanation](https://sqlite.org/lang_datefunc.html)
+
+[Sqlite date & time explanation tutorial point](https://www.tutorialspoint.com/sqlite/sqlite_date_time.htm)
