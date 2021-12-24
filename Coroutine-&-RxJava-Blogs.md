@@ -11,3 +11,7 @@
 * [A safer way to collect flows from Android UIs](https://medium.com/androiddevelopers/a-safer-way-to-collect-flows-from-android-uis-23080b1f8bda)
 * [Coroutines on Android (part I): Getting the background](https://medium.com/androiddevelopers/coroutines-on-android-part-i-getting-the-background-3e0e54d20bb)
 * [Cancellation in coroutines](https://medium.com/androiddevelopers/cancellation-in-coroutines-aa6b90163629)
+
+## Simplify API with Coroutine
+
+* [Simplifying APIs with coroutines and Flow](https://manuelvivo.dev/simplifying-apis-coroutines)
