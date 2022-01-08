@@ -2,4 +2,4 @@
 * [Animation in android with custom view](https://proandroiddev.com/android-bring-life-to-your-custom-view-8604ab3967b3)
 
 ### Animation
-* (Github Animation tutorial)[https://github.com/SmartToolFactory/Animation-Tutorials]
+* [Github Animation tutorial](https://github.com/SmartToolFactory/Animation-Tutorials)
