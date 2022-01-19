@@ -7,3 +7,4 @@
 ## Date - 19 Jan 2022
 * [https://android.googlesource.com/platform/development/+/master/samples/Vault/src/com/example/android/vault/SecretKeyWrapper.java](https://android.googlesource.com/platform/development/+/master/samples/Vault/src/com/example/android/vault/SecretKeyWrapper.java)
 * [https://stackoverflow.com/questions/20466432/android-keystore-secure-value-of-key](https://stackoverflow.com/questions/20466432/android-keystore-secure-value-of-key)
+* [https://nelenkov.blogspot.com/2013/08/credential-storage-enhancements-android-43.html](https://nelenkov.blogspot.com/2013/08/credential-storage-enhancements-android-43.html)
