@@ -76,3 +76,15 @@ project assignment - LatestNews- show list of news from newsapi.org
 * Cold app start in android application
 * Systrace
 * a/b testing
+
+### Twin Health (Manager Round)
+* How is your day look like?
+* Tell me about a challenging project you worked on.
+* Tell me the concept of fragment. Use cases of fragment. Tell me use case when u have to activity and not fragment.
+* What are things you look after pushing the feature in production. To improve your app/feature further?
+* What you look into when you review the PR?
+* How would you keep security of your Android app?
+* How would improve performance of your Android app?
+* What are the measures you will take to improve battery consumption 
+* How would you improve collaboration in the team?
+* What is your flutter experience?
