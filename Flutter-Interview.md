@@ -1,5 +1,4 @@
-###
-Gojeck (By Rajat)
+### Gojeck (By Rajat)
 * Lifecycle of widget
 * Bloc architecture 
 * Stateless and Stateful widget
