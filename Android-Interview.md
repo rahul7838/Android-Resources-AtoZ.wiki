@@ -104,4 +104,4 @@ project assignment - LatestNews- show list of news from newsapi.org
 * What is StateFlow?
 * Have you used Crashlytics?
 * In What scenario we can not use emulator. Like sensor?
-*  
+*  what information Google play give from developer point of view?
