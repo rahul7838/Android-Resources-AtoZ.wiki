@@ -88,3 +88,20 @@ project assignment - LatestNews- show list of news from newsapi.org
 * What are the measures you will take to improve battery consumption 
 * How would you improve collaboration in the team?
 * What is your flutter experience?
+
+### TWin Health Round 2
+* What is ANR, How to detect ANR happened.
+* After knowing ANR happended how would you find the part of code using caused ANR. How would you fix ANR.
+* Dagger VS Koin? which is more performant and why?
+* Kotlin vs Java
+* MVVM vs MVVM with clean Architecture
+* How would you sync data?
+* How would you trigger time critical notification?
+* Have u used Jetpack compose?
+* RxJava vs Coroutine? Is it comparable ?
+* Which debugger who have used. 
+* RxJava Observable counter part in coroutine?
+* What is StateFlow?
+* Have you used Crashlytics?
+* In What scenario we can not use emulator. Like sensor?
+*  
