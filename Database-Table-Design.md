@@ -9,3 +9,6 @@
 [Sqlite Date & Time explanation](https://sqlite.org/lang_datefunc.html)
 
 [Sqlite date & time explanation tutorial point](https://www.tutorialspoint.com/sqlite/sqlite_date_time.htm)
+
+*****************************************************************************************************************
+
