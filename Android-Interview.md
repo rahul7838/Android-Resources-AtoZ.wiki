@@ -105,3 +105,11 @@ project assignment - LatestNews- show list of news from newsapi.org
 * Have you used Crashlytics?
 * In What scenario we can not use emulator. Like sensor?
 *  what information Google play give from developer point of view?
+
+### Twin Health (System design round)
+* Design an health app
+* Authentication using JWT token. Session token and refresh token
+* How to determine push notification is sent to correct device.
+* Design API for the given scenario
+* How will you encrypt the data 
+* 
