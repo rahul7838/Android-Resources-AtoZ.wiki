@@ -108,8 +108,9 @@ project assignment - LatestNews- show list of news from newsapi.org
 
 ### Twin Health (System design round)
 * Design an health app
-* Authentication using JWT token. Session token and refresh token
-* How to determine push notification is sent to correct device.
-* Design API for the given scenario
-* How will you encrypt the data 
+* Authentication using JWT token. Session token and refresh token (Authentication)
+* How to determine push notification is sent to correct device.(Push Notification)
+* Design API for the given scenario (Api design)
+* How will you encrypt the data (security)
+* Database design and database query (optimising monolithic database) database having 120 columns.
 * 
