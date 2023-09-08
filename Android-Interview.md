@@ -30,6 +30,7 @@ or any other component like work manager etc etc
 * How recyclerview works internally
 * How to reduce apk size
 * Are you aware of strict mode in debugging
+* How in app, app update works.
 * [Things to check before releasing your code](https://medium.com/mindorks/android-app-release-checklist-for-the-production-launch-4095f46d04fa)
 
 
