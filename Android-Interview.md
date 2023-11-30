@@ -122,3 +122,4 @@ project assignment - LatestNews- show list of news from newsapi.org
 * What is difference between Coroutine and Thread. When should we use coroutine and when Thread
 * View Lifecycle
 * Elvis operator, optimise apk size, apk compilation process, fragment lifecycle, SOLID, design pattern, MVVM, data type nullable and non nullable.
+* what is structure concurrency. And how can we achieve it using Thread.
