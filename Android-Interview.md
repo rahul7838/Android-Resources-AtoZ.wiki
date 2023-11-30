@@ -114,4 +114,11 @@ project assignment - LatestNews- show list of news from newsapi.org
 * Design API for the given scenario (Api design)
 * How will you encrypt the data (security)
 * Database design and database query (optimising monolithic database) database having 120 columns.
-* 
+
+### Walmart Round 1 Data structure 
+* Given an array nums and target. Find the subarray with min length whose sum is equal to or greater then target. If no such array is found return 0.
+
+### Walmart Round 2
+* What is difference between Coroutine and Thread. When should we use coroutine and when Thread
+* View Lifecycle
+* Elvis operator, optimise apk size, apk compilation process, fragment lifecycle, SOLID, design pattern, MVVM, data type nullable and non nullable.
